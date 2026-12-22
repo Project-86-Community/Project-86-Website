@@ -26,4 +26,6 @@ In `index.html`, change:
 | `marks/` | Personal marks shipped with the game, each credited on the page to the author recorded in its game data |
 | `p86-logo.png` | P-86 wordmark from the game |
 
-Chakra Petch and DM Sans are used under the SIL Open Font License. The licences are in `assets/`.
+Barlow is used under the SIL Open Font License, in `assets/OFL-Barlow.txt`.
+
+The site is dark by default. The button in the footer switches to light, and the choice is remembered in the browser.
