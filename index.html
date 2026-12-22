@@ -3,173 +3,335 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#151715">
-  <meta name="description" content="Project 86 is a free, community-made 86: Eighty-Six mech combat game. Play the v2 alpha solo or in six-player co-op.">
-  <meta property="og:title" content="Project 86 — The Anniversary Update">
-  <meta property="og:description" content="Spearhead Camp, six-player co-op and Operation Morpho. Download the v2 alpha on itch.io.">
-  <meta property="og:image" content="https://project-86-community.github.io/Project-86-Website/assets/combat.webp">
-  <title>Project 86 — The Anniversary Update</title>
+  <title>Project 86 fan game</title>
+  <meta name="description" content="Project 86 is a free, community-made 86: Eighty-Six mech game for Windows, macOS and Linux. Play v2.3.0-alpha solo or in six-player co-op.">
+  <meta name="theme-color" content="#0b0c0e">
+  <link rel="canonical" href="https://project-86-community.github.io/Project-86-Website/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://project-86-community.github.io/Project-86-Website/">
+  <meta property="og:title" content="Project 86, a free 86: Eighty-Six fan game">
+  <meta property="og:description" content="The winter update is out: a snowed-in Spearhead Camp, five new languages and nine new personal marks.">
+  <meta property="og:image" content="https://project-86-community.github.io/Project-86-Website/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/p86-logo.png" type="image/png">
+  <link rel="preload" href="assets/chakra-petch-700-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <link rel="preload" href="assets/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
 </head>
-<body id="top">
+<body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="shell header-inner">
-      <a class="brand" href="#top" aria-label="Project 86 home"><img src="assets/p86-logo.png" alt="" width="86" height="38"><span class="brand-name">PROJECT 86<small>COMMUNITY FAN GAME</small></span></a>
-      <nav aria-label="Main navigation">
-        <a href="#overview">The game</a>
-        <a href="#roadmap">Roadmap</a>
-        <a href="#community">Community</a>
-      </nav>
-      <a class="button compact" href="#download">Download</a>
-    </div>
+
+  <header class="dark">
+    <a class="brand" href="#main"><img src="assets/p86-logo.png" alt="" width="86" height="38">Project 86</a>
+    <nav aria-label="Main">
+      <a href="#winter">What’s new</a>
+      <a href="#missions">Missions</a>
+      <a href="#mechs">Mechs</a>
+      <a href="#marks">Personal marks</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#community">Community</a>
+    </nav>
+    <a class="button" href="#download">Download</a>
   </header>
+
   <main id="main">
-    <section class="hero" aria-labelledby="title">
-      <div class="shell hero-inner">
-        <div class="hero-copy">
-          <p class="release-label"><span>V2 ALPHA</span><time datetime="2026-11-19">19 NOV 2026</time></p>
-          <h1 id="title">Anniversary<br>Update</h1>
-          <p class="hero-description">Pilot a Feldreß against the Legion in a free, community-made <cite>86: Eighty-Six</cite> game. Deploy solo or with up to five squadmates.</p>
-          <div class="actions">
-            <a class="button primary" href="https://project-86.itch.io/project-86">Download on itch.io</a>
-            <a class="button ghost" href="https://youtu.be/grsBAy2hnkY"><span class="play" aria-hidden="true"></span> Watch trailer</a>
+    <section class="hero dark">
+      <picture>
+        <source media="(max-width: 760px)" srcset="assets/hero-small.webp">
+        <img src="assets/hero.webp" width="2400" height="1350" fetchpriority="high" alt="A white Reginleif leaps over a battlefield criss-crossed by tracer fire, with rockets climbing behind it and Legion units below.">
+      </picture>
+      <div class="hero-copy">
+        <div>
+          <h1>Project 86</h1>
+          <p>A free <cite>86: Eighty-Six</cite> fan game, made by its community. Take a walking coffin into battle against the Legion, alone or with up to five squadmates.</p>
+        </div>
+        <div class="actions">
+          <a class="button" href="https://project-86.itch.io/project-86#download">Download v2.3.0-alpha</a>
+          <a class="button quiet" href="https://youtu.be/grsBAy2hnkY">Watch the trailer</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="news">
+      <img src="assets/million.webp" width="1600" height="900" loading="lazy" alt="Announcement graphic: 1,000,000 Legion destroyed by all players. Thank you for playing! A Reginleif fires its main gun.">
+      <div>
+        <time datetime="2026-12-18">18 December 2026</time>
+        <h2>The next wave will be bigger</h2>
+        <p>Players have now taken down a million Legion between them, across every mission and every sortie. They are coming back in greater numbers, so be ready, Processors.</p>
+      </div>
+    </section>
+
+    <section class="band winter" id="winter">
+      <div class="wrap">
+        <div class="lead">
+          <h2>Winter has reached Spearhead Camp</h2>
+          <p>Version 2.3.0-alpha came out on 13 December. The camp is where your squad meets between sorties: walk around as your pilot, pick up TP the cat, then board your mech and head out together.</p>
+        </div>
+      </div>
+      <figure class="photo"><img src="assets/winter-camp.webp" width="1800" height="1013" loading="lazy" alt="A blonde pilot holds TP, the black cat, beside a snowman in a steel helmet and striped scarf outside the camp building."></figure>
+      <div class="wrap">
+        <div class="changes">
+          <div>
+            <h3>In the camp</h3>
+            <ul>
+              <li>Snow, Christmas decorations and a day and night cycle</li>
+              <li>Snowball fights and a handgun</li>
+              <li>Timed challenges at the can range</li>
+              <li>A common building with a lounge, canteen and reading room</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Your pilot</h3>
+            <ul>
+              <li>A new appearance screen</li>
+              <li>15 hairstyles for female pilots, with male styles to follow</li>
+              <li>Body proportion sliders</li>
+              <li>Nine more <a href="#marks">personal marks</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>In the field</h3>
+            <ul>
+              <li>EF-02 loads faster and uses less memory</li>
+              <li>Rejoining a mission restores your kills and damage</li>
+              <li>Mission stats update live</li>
+              <li><a href="https://project-86.itch.io/project-86/devlog/1858837/v230-alpha-camp-winter-theme-languages">Read the full patch notes</a></li>
+            </ul>
           </div>
         </div>
-        <figure class="hero-media">
-          <div class="capture-frame">
-            <img class="hero-photo" src="assets/combat.webp" alt="A volley of missiles lights up the battlefield" width="1440" height="810" fetchpriority="high">
-          </div>
-          <figcaption>PROJECT 86 / IN-GAME CAPTURE</figcaption>
-        </figure>
-      </div>
-    </section>
-    <div class="release-bar">
-      <div class="shell release-inner">
-        <p><strong>Three years of Project 86</strong><span>Spearhead Camp · Co-op sorties · Operation Morpho</span></p>
-        <a href="https://project-86.itch.io/project-86/devlog/1789119/v2xx-alpha-third-year-anniversary-release">Read the patch notes</a>
-      </div>
-    </div>
-
-    <section class="section shell" id="overview">
-      <div class="section-head" id="modes">
-        <h2>Inside the v2 alpha</h2>
-        <p>The anniversary release completes the core FPS and multiplayer features. It adds a walkable squad base, expands the mech roster and brings the first act of Operation Morpho into play.</p>
-      </div>
-      <div class="features">
-        <article class="feature">
-          <img src="assets/spearhead.webp" alt="A mech and Fido in a wooded camp" width="1920" height="1080" loading="lazy">
-          <div class="feature-copy">
-            <p class="label">Experimental</p>
-            <h3>Spearhead Camp</h3>
-            <p>Meet your squad on foot, visit TP and Fido, and take your mech to the firing range before a sortie.</p>
-          </div>
-        </article>
-        <article class="feature">
-          <img src="assets/plains.webp" alt="A pilot aiming from a mech cockpit on the plains" width="1280" height="718" loading="lazy">
-          <div class="feature-copy">
-            <p class="label">Solo or up to six players</p>
-            <h3>Plains &amp; city sorties</h3>
-            <p>Take on the Legion across open plains and city streets. Fly solo offline or join a squad online.</p>
-          </div>
-        </article>
-        <article class="feature">
-          <img src="assets/morpho.webp" alt="A mech faces a towering machine at night" width="1360" height="765" loading="lazy">
-          <div class="feature-copy">
-            <p class="label">EF-05 · Act I</p>
-            <h3>Operation Morpho</h3>
-            <p>Face the Morpho in the opening act of Operation EF-05.</p>
-          </div>
-        </article>
+        <ul class="languages" aria-label="Available languages">
+          <li>English</li>
+          <li lang="fr">Français</li>
+          <li lang="de">Deutsch</li>
+          <li lang="pl">Polski</li>
+          <li lang="ru">Русский</li>
+          <li lang="th">ไทย</li>
+          <li><a href="https://crowdin.com/project/project-86">Help translate the game on Crowdin</a></li>
+        </ul>
       </div>
     </section>
 
-    <section class="lineup">
-      <div class="shell lineup-inner">
-        <figure>
-          <img src="assets/lineup.webp" alt="A mech at rest in a grassy valley" width="900" height="581" loading="lazy">
-        </figure>
+    <section class="band dark missions" id="missions">
+      <div class="wrap lead">
+        <h2>Pick your sortie</h2>
+        <p>Every mission is unlocked from the start. Quick Join finds you an open squad of up to six, and Fly Solo runs the same missions offline.</p>
+      </div>
+      <div class="stage">
+        <div class="tabs" role="tablist" aria-label="Missions" hidden>
+          <button role="tab" id="tab-02" aria-controls="ef-02">EF-02 Large Scale Offensive</button>
+          <button role="tab" id="tab-04" aria-controls="ef-04">EF-04 Special Reconnaissance</button>
+          <button role="tab" id="tab-05" aria-controls="ef-05">EF-05 Operation Morpho</button>
+        </div>
+        <article class="mission" id="ef-02">
+          <img src="assets/ef-02.webp" width="1800" height="1125" loading="lazy" alt="A Reginleif holds a grassy slope as tracers cut into a line of advancing Legion.">
+          <div>
+            <h3>EF-02 Large Scale Offensive</h3>
+            <p>Waves of Legion across an open valley of lakes and pine forest. From v2.4.0 this map becomes the test bed for battles with thousands of units.</p>
+          </div>
+        </article>
+        <article class="mission" id="ef-04">
+          <img src="assets/ef-04.webp" width="1800" height="1013" loading="lazy" alt="A rocket-armed Reginleif perches on a rooftop above a grey city with smoke on the horizon.">
+          <div>
+            <h3>EF-04 Special Reconnaissance</h3>
+            <p>Fight street by street and over the rooftops of a ruined city while Skorpion artillery shells it. This is the most demanding map for older PCs.</p>
+          </div>
+        </article>
+        <article class="mission" id="ef-05">
+          <img src="assets/ef-05.webp" width="1800" height="1013" loading="lazy" alt="A Reginleif in the dark below the Morpho, a towering winged railgun with a single blue eye.">
+          <div>
+            <h3>EF-05 Operation Morpho</h3>
+            <p>Act 1: a night assault on the Morpho, the Legion’s railgun. It throws rubble, charges and fires salvos that get faster with the difficulty.</p>
+          </div>
+        </article>
+      </div>
+      <p class="note wrap">EF-01 First Ward and EF-03 Large Plains are playable too.</p>
+    </section>
+
+    <section class="band machines" id="mechs">
+      <img src="assets/reginleif-fido.webp" width="2000" height="1125" loading="lazy" alt="A Reginleif rests in tall grass and heather beside Fido, the orange supply Scavenger.">
+      <div class="wrap sides">
         <div>
-          <h2>Choose your mech</h2>
-          <p>The lightweight Juggernaut is unforgiving. Try a Reginleif or the heavily armoured Vanagandr if you want more room for error.</p>
+          <h2>What you pilot</h2>
+          <p>The Juggernaut is light, thin-skinned and unforgiving. Move up to a Reginleif or the Vanagandr when you want better odds, and keep Fido alive, because he carries your ammunition.</p>
           <dl>
-            <div><dt>San Magnolia</dt><dd>Two Juggernaut variants</dd></div>
-            <div><dt>Federacy of Giad</dt><dd>Five Reginleifs and the Vanagandr</dd></div>
-            <div><dt>Roa Gracia</dt><dd>Barushka <span>(light novel vol. 5)</span></dd></div>
+            <div><dt>Juggernaut</dt><dd>San Magnolia. Standard and Blade versions.</dd></div>
+            <div><dt>Reginleif</dt><dd>Giad. Standard, Blade, Autocannon, MLRS and Extended Range versions.</dd></div>
+            <div><dt>Vanagandr</dt><dd>Giad. An eight-legged tank with a 120 mm gun, two machine guns and 1,800 HP.</dd></div>
+            <div><dt>Roa Gracia</dt><dd><details><summary>Show the mech (light novel 5 spoiler)</summary>Barushka Matushka</details></dd></div>
+          </dl>
+        </div>
+        <div>
+          <h2>What hunts you</h2>
+          <p>Missions already run with more than 200 Legion alive at once.</p>
+          <dl>
+            <div><dt>Ameise</dt><dd>Scouts that arrive in swarms</dd></div>
+            <div><dt>Grauwolf</dt><dd>Rocket launchers on legs</dd></div>
+            <div><dt>Löwe</dt><dd>A 120 mm tank that can leap</dd></div>
+            <div><dt>Dinosauria</dt><dd>A 155 mm heavy tank</dd></div>
+            <div><dt>Skorpion</dt><dd>Long-range artillery</dd></div>
+            <div><dt>Morpho</dt><dd>The railgun, in EF-05</dd></div>
           </dl>
         </div>
       </div>
     </section>
 
-    <section class="roadmap" id="roadmap">
-      <div class="shell roadmap-inner">
-        <p class="label">Phase 3 · 2027 development focus</p>
-        <h2>RTS Handler Mode</h2>
-        <p>The next phase focuses on real-time strategy that works alongside the FPS. More mechs, maps and modes, plus visual and balance updates, will continue during development.</p>
-      </div>
-    </section>
-
-    <section class="section shell download" id="download">
-      <div>
-        <p class="label">V2 alpha · Free to play</p>
-        <h2>Download Project 86</h2>
-        <p>Get the game from itch.io or install the itch desktop app to manage your download.</p>
-        <div class="actions">
-          <a class="button primary" href="https://project-86.itch.io/project-86">Get the game</a>
-          <a class="button ghost" href="https://itch.io/app">Get the itch app</a>
+    <section class="band marks" id="marks">
+      <div class="wrap">
+        <div class="lead">
+          <h2>Personal marks, drawn by players</h2>
+          <p>Processors who survive long enough paint a mark on their machine. These were designed by the community and are in the game now. To submit yours, follow the instructions in <a href="https://discord.com/invite/Yh2TQH97yA">#personal-mark-entry on Discord</a>.</p>
         </div>
-      </div>
-      <aside aria-labelledby="issues">
-        <h3 id="issues">Known issues</h3>
-        <p>Players have reported multiplayer freezes and trouble connecting to lobbies. You can play missions offline with <strong>Fly Solo</strong> on the Deploy screen.</p>
-        <a class="text-link" href="https://discord.com/invite/Yh2TQH97yA">Report bugs in Discord’s #game-issues</a>
-      </aside>
-    </section>
-
-    <section class="community" id="community">
-      <div class="shell section">
-        <div class="section-head">
-          <h2>Built by the community</h2>
-          <p>Thank you to everyone who played, filed bugs, contributed and supported Project 86 over the past three years. Anniversary trailer music by XYETRY.</p>
-        </div>
-        <ul class="community-links">
-          <li><a href="https://discord.com/invite/Yh2TQH97yA">Join Discord</a></li>
-          <li><a href="https://www.patreon.com/project86">Support on Patreon</a></li>
-          <li><a href="https://project-86.itch.io/project-86">Rate on itch.io</a></li>
-          <li><a href="https://x.com/86UnknownGlory">Follow on X</a></li>
+        <ul>
+          <li><img src="assets/marks/aequilibrium.webp" width="300" height="208" loading="lazy" alt=""><b>Aequilibrium</b><span>Amzprime</span></li>
+          <li><img src="assets/marks/arrose.webp" width="300" height="252" loading="lazy" alt=""><b>Arrose</b><span>tree</span></li>
+          <li><img src="assets/marks/blue-bat.webp" width="300" height="176" loading="lazy" alt=""><b>Blue Bat</b><span>Efford13</span></li>
+          <li><img src="assets/marks/chipped-pick.webp" width="300" height="299" loading="lazy" alt=""><b>Chipped Pick</b><span>hydra</span></li>
+          <li><img src="assets/marks/copperhead.webp" width="300" height="288" loading="lazy" alt=""><b>Copperhead</b><span>Kriegsadler</span></li>
+          <li><img src="assets/marks/dauerfeuer.webp" width="300" height="222" loading="lazy" alt=""><b>Dauerfeuer</b><span>Blackdragonfire</span></li>
+          <li><img src="assets/marks/dainsleif.webp" width="297" height="300" loading="lazy" alt=""><b>Dáinsleif</b><span>「 Augu &quot;Dáinsleif&quot; Arse 」</span></li>
+          <li><img src="assets/marks/deadeye.webp" width="281" height="300" loading="lazy" alt=""><b>Deadeye</b><span>DEADEYE</span></li>
+          <li><img src="assets/marks/exia.webp" width="300" height="246" loading="lazy" alt=""><b>Exia</b><span>ES7_Exia</span></li>
+          <li><img src="assets/marks/fang-and-i.webp" width="300" height="241" loading="lazy" alt=""><b>Fang and I</b><span>Danger_Dino_G</span></li>
+          <li><img src="assets/marks/fantail.webp" width="283" height="300" loading="lazy" alt=""><b>Fantail</b><span>lcual</span></li>
+          <li><img src="assets/marks/fencer.webp" width="297" height="300" loading="lazy" alt=""><b>Fencer</b><span>Kri0o0</span></li>
+          <li><img src="assets/marks/flounder.webp" width="300" height="165" loading="lazy" alt=""><b>Flounder</b><span>Flecktarn</span></li>
+          <li><img src="assets/marks/gardienpale.webp" width="221" height="300" loading="lazy" alt=""><b>Gardienpale</b><span>Zéros</span></li>
+          <li><img src="assets/marks/ghost.webp" width="300" height="246" loading="lazy" alt=""><b>Ghost</b><span>Dark 『Y』</span></li>
+          <li><img src="assets/marks/golem.webp" width="300" height="204" loading="lazy" alt=""><b>Golem</b><span>Kri0o0</span><em>Contest winner</em></li>
+          <li><img src="assets/marks/hippo.webp" width="264" height="300" loading="lazy" alt=""><b>Hippo</b><span>Hippo</span></li>
+          <li><img src="assets/marks/inefficient-hypothermia.webp" width="300" height="288" loading="lazy" alt=""><b>Inefficient Hypothermia</b><span>SkyQuest The ...</span></li>
+          <li><img src="assets/marks/jangbal.webp" width="300" height="189" loading="lazy" alt=""><b>Jangbal</b><span>tree</span><em>Contest winner</em></li>
+          <li><img src="assets/marks/jessore.webp" width="256" height="300" loading="lazy" alt=""><b>Jessore</b><span>tree</span></li>
+          <li><img src="assets/marks/kolibri.webp" width="273" height="300" loading="lazy" alt=""><b>Kolibri</b><span>Viper_</span></li>
+          <li><img src="assets/marks/lancelot.webp" width="198" height="300" loading="lazy" alt=""><b>Lancelot</b><span>Kri0o0</span></li>
+          <li><img src="assets/marks/lightning.webp" width="300" height="236" loading="lazy" alt=""><b>Lightning</b><span>Positivitea</span></li>
+          <li><img src="assets/marks/mongrel.webp" width="236" height="300" loading="lazy" alt=""><b>Mongrel</b><span>Mongrel</span></li>
+          <li><img src="assets/marks/packhound.webp" width="254" height="300" loading="lazy" alt=""><b>Packhound</b><span>Positivitea</span></li>
+          <li><img src="assets/marks/phantom.webp" width="300" height="216" loading="lazy" alt=""><b>Phantom</b><span>Frata</span></li>
+          <li><img src="assets/marks/polaris.webp" width="300" height="291" loading="lazy" alt=""><b>Polaris</b><span>Positivitea</span></li>
+          <li><img src="assets/marks/puppeteer.webp" width="300" height="283" loading="lazy" alt=""><b>Puppeteer</b><span>Kri0o0</span></li>
+          <li><img src="assets/marks/scorching-siren.webp" width="300" height="240" loading="lazy" alt=""><b>Scorching Siren</b><span>Positivitea</span></li>
+          <li><img src="assets/marks/seerose.webp" width="300" height="243" loading="lazy" alt=""><b>Seerose</b><span>Rika</span></li>
+          <li><img src="assets/marks/shooting-star.webp" width="300" height="300" loading="lazy" alt=""><b>Shooting Star</b><span>Kriegsadler</span><em>Contest winner</em></li>
+          <li><img src="assets/marks/silent-requiem.webp" width="267" height="300" loading="lazy" alt=""><b>Silent Requiem</b><span>Kazuto Von Harlock</span></li>
+          <li><img src="assets/marks/spuk.webp" width="300" height="285" loading="lazy" alt=""><b>Spuk</b><span>CT3026</span></li>
+          <li><img src="assets/marks/stingray.webp" width="300" height="271" loading="lazy" alt=""><b>Stingray</b><span>@8100N3</span></li>
+          <li><img src="assets/marks/tears-of-freedom.webp" width="244" height="300" loading="lazy" alt=""><b>Tears of Freedom</b><span>nobody</span></li>
+          <li><img src="assets/marks/the-evangelist.webp" width="300" height="219" loading="lazy" alt=""><b>The Evangelist</b><span>Vetromus</span><em>Contest winner</em></li>
+          <li><img src="assets/marks/thunderbird.webp" width="300" height="220" loading="lazy" alt=""><b>Thunderbird</b><span>[Ewok_Pilot]</span><em>Contest winner</em></li>
+          <li><img src="assets/marks/trident.webp" width="300" height="187" loading="lazy" alt=""><b>Trident</b><span>Seikato</span></li>
+          <li><img src="assets/marks/vulcan.webp" width="300" height="275" loading="lazy" alt=""><b>Vulcan</b><span>XDKaioden</span></li>
+          <li><img src="assets/marks/will-o-wisp.webp" width="300" height="296" loading="lazy" alt=""><b>Will O Wisp</b><span>Kri0o0</span></li>
+          <li><img src="assets/marks/wraith.webp" width="300" height="294" loading="lazy" alt=""><b>Wraith</b><span>Positivitea</span></li>
+          <li><img src="assets/marks/xolotl.webp" width="300" height="262" loading="lazy" alt=""><b>Xolotl</b><span>Exa.Kin</span></li>
         </ul>
-        <div class="details">
-          <details id="controls">
-            <summary>Controls</summary>
-            <p>Use WASD to move, left click for the main weapon, right click for the secondary weapon, the mouse wheel to zoom and Esc to pause. In camp, use Alt for the quick menu and hold L to exit your mech.</p>
-          </details>
-          <details id="contribute">
-            <summary>Contribute to the game</summary>
-            <p>Join Discord to talk about code, art, level design or testing. See the <a href="https://github.com/Taliayaya/Project-86/wiki/Project-Installation">installation wiki</a> and <a href="https://github.com/Taliayaya/Project-86">game repository</a> for development.</p>
-          </details>
-          <details id="team">
-            <summary>Team credits</summary>
-            <ul class="credits">
-              <li><strong>Lead developer</strong> <a href="https://github.com/Taliayaya">Taliayaya</a></li>
-              <li><strong>Website maintainer</strong> NOTSUV</li>
-              <li><strong>Development</strong> Ghost, Føx, Dragon-LV, AppleFlower, Kapłan Lántiān XtaliReproduktorX</li>
-              <li><strong>Art</strong> Excalibur’s Blad, adaruu, Riptide, unknown-user, Artzea</li>
-              <li><strong>Sound</strong> XYETRY, เRain</li>
-              <li><strong>Social</strong> Manu, xXxSilverHairedElfBabexXx, ES7_Exia, Mast3r_Zhai</li>
-            </ul>
-          </details>
+      </div>
+    </section>
+
+    <section class="band roadmap" id="roadmap">
+      <div class="wrap">
+        <div class="lead">
+          <h2>Next: command the squadron as its Handler</h2>
+          <p>Real-time strategy is the main focus for 2027. It adds Handler gameplay alongside the mech combat, with friendly AI units and a smarter Legion. Dates are the team’s targets and may move.</p>
+        </div>
+        <ol>
+          <li><h3>v2.4.0-alpha</h3><p>EF-02 starts testing the new Legion units, with 4,000 or more on the field at once.</p></li>
+          <li><h3>February 2027</h3><p>First main release of the strategy mode, for the 10th anniversary of <cite>86</cite>.</p></li>
+          <li><h3>June 2027</h3><p>Strategy mode complete.</p></li>
+          <li><h3>End of 2027</h3><p>The goal for leaving alpha.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" id="download">
+      <div class="wrap get">
+        <div>
+          <h2>Download v2.3.0-alpha</h2>
+          <p>Free on itch.io. The itch app is the easiest way to install it, and it keeps the game updated for you.</p>
+          <ul class="platforms">
+            <li>Windows <span>3.1 GB</span></li>
+            <li>macOS <span>3.1 GB</span></li>
+            <li>Linux <span>3.2 GB</span></li>
+          </ul>
+          <div class="actions">
+            <a class="button" href="https://project-86.itch.io/project-86#download">Get the game on itch.io</a>
+            <a class="button quiet" href="https://itch.io/app">Get the itch app</a>
+          </div>
+        </div>
+        <div class="help">
+          <h3>Windows crashes when a mission loads</h3>
+          <p>This is a Unity bug with DirectX 12. Start the game with <code>Project-86_dx11.bat</code> from the game folder instead.</p>
+          <h3>macOS says the app is damaged</h3>
+          <p>Archive Utility doesn’t unpack the zip properly. Install through the itch app, or extract it with <code>ditto -x -k</code>, then run <code>xattr -cr</code> on the app.</p>
+          <h3>Controls</h3>
+          <p>WASD to move, left and right click to fire, X to change rounds, mouse wheel to zoom, R to call Fido. In camp, Alt opens the quick menu, C changes your appearance and holding L leaves your mech. Gamepads work, and buttons can be rebound in Settings.</p>
+          <h3>Something else broke</h3>
+          <p>It’s an alpha, so expect bugs. Report them in <a href="https://discord.com/invite/Yh2TQH97yA">#game-issues on Discord</a> and attach your Player.log.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band dark" id="community">
+      <div class="wrap">
+        <h2>Three years, built by the people who play it</h2>
+        <ul class="links">
+          <li><a href="https://discord.com/invite/Yh2TQH97yA"><b>Discord</b>News, squads and bug reports, with more than 3,700 members</a></li>
+          <li><a href="https://www.patreon.com/project86"><b>Patreon</b>Support development</a></li>
+          <li><a href="https://project-86.itch.io/project-86"><b>Rate on itch.io</b>Ratings help other people find the game</a></li>
+          <li><a href="https://github.com/Taliayaya/Project-86"><b>GitHub</b>The game’s source code</a></li>
+          <li><a href="https://crowdin.com/project/project-86"><b>Crowdin</b>Translate the game into your language</a></li>
+          <li><a href="https://x.com/86UnknownGlory"><b>X</b>@86UnknownGlory</a></li>
+        </ul>
+        <p class="join">Want to help with code, art, level design or testing? Say hello on Discord, then follow the <a href="https://github.com/Taliayaya/Project-86/wiki/Project-Installation">installation guide</a>.</p>
+        <div class="credits">
+          <div><h3>Lead developer</h3><p><a href="https://github.com/Taliayaya">Taliayaya</a></p></div>
+          <div><h3>Development</h3><p>Ghost, Føx, Dragon-LV, AppleFlower, Kapłan Lántiān XtaliReproduktorX</p></div>
+          <div><h3>Art</h3><p>Excalibur’s Blad, adaruu, Riptide, unknown-user, Artzea. Vanagandr model by Winter.</p></div>
+          <div><h3>Sound</h3><p>XYETRY, เRain</p></div>
+          <div><h3>Social</h3><p>Manu, xXxSilverHairedElfBabexXx, ES7_Exia, Mast3r_Zhai</p></div>
+          <div><h3>Website maintainer</h3><p>NOTSUV</p></div>
         </div>
       </div>
     </section>
   </main>
+
   <footer>
-    <div class="shell footer-inner">
-      <a class="brand" href="#top"><img src="assets/p86-logo.png" alt="" width="86" height="38"><span class="brand-name">PROJECT 86<small>COMMUNITY FAN GAME</small></span></a>
-      <p>An unofficial <cite>86: Eighty-Six</cite> fan game.</p>
-      <a href="#top">Back to top</a>
-    </div>
+    <p>An unofficial fan game. <cite>86: Eighty-Six</cite> belongs to Asato Asato and its rights holders.</p>
+    <a href="#main">Back to top</a>
   </footer>
+
+  <script>
+  {
+    // Mission tabs. Without JavaScript all three missions are simply stacked.
+    const list = document.querySelector('.tabs');
+    const tabs = [...list.children];
+    const show = (tab, focus) => {
+      for (const t of tabs) {
+        const on = t === tab;
+        t.setAttribute('aria-selected', on);
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      }
+      if (focus) tab.focus();
+    };
+    for (const t of tabs) {
+      const panel = document.getElementById(t.getAttribute('aria-controls'));
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('aria-labelledby', t.id);
+      t.addEventListener('click', () => show(t));
+    }
+    list.addEventListener('keydown', e => {
+      const i = tabs.indexOf(document.activeElement);
+      const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+      if (to === undefined) return;
+      e.preventDefault();
+      show(tabs.at(to % tabs.length), true);
+    });
+    list.hidden = false;
+    show(tabs[0]);
+    document.documentElement.classList.add('js');
+  }
+  </script>
 </body>
 </html>
